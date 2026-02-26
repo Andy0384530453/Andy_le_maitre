@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon_atoms.ico" type="image/x-icon">
+    <title>LUXE AUTO — Voitures de Prestige</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Loader -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">LUXE AUTO</div>
+            <div class="loader-bar">
+                <div class="loader-bar-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-luxe">LUXE</span><span class="logo-auto">AUTO</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Accueil</a></li>
+                <li><a href="#collection" class="nav-link">Collection</a></li>
+                <li><a href="#about" class="nav-link">À Propos</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <img src="https://mgx-backend-cdn.metadl.com/generate/images/988877/2026-02-25/e6cc118e-c4d3-48df-81e6-ba3f652232a5.png" alt="Luxury Cars" class="hero-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-subtitle reveal-up">— COLLECTION 2026 —</p>
+            <h1 class="hero-title">
+                <span class="reveal-up delay-1">L'Excellence</span>
+                <span class="reveal-up delay-2">Automobile</span>
+            </h1>
+            <p class="hero-desc reveal-up delay-3">Découvrez les voitures les plus exclusives et prestigieuses au monde</p>
+            <a href="#collection" class="btn-primary reveal-up delay-4">
+                <span>Explorer la Collection</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+            </a>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item reveal-up">
+                    <span class="stat-number" data-target="8">0</span>
+                    <span class="stat-label">Modèles Exclusifs</span>
+                </div>
+                <div class="stat-item reveal-up delay-1">
+                    <span class="stat-number" data-target="4200" data-suffix="+">0</span>
+                    <span class="stat-label">Chevaux Combinés</span>
+                </div>
+                <div class="stat-item reveal-up delay-2">
+                    <span class="stat-number" data-target="420" data-suffix=" km/h">0</span>
+                    <span class="stat-label">Vitesse Max</span>
+                </div>
+                <div class="stat-item reveal-up delay-3">
+                    <span class="stat-number" data-target="15" data-prefix="€" data-suffix="M+">0</span>
+                    <span class="stat-label">Valeur Totale</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="collection" class="collection-section">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <p class="section-subtitle">Notre Sélection</p>
+                <h2 class="section-title">Collection <span class="text-accent">Prestige</span></h2>
+                <p class="section-desc">Chaque véhicule est une œuvre d'art mécanique, alliant performance brute et design intemporel</p>
+            </div>
+
+            <div class="filter-bar reveal-up">
+                <button class="filter-btn active" data-filter="all">Toutes</button>
+                <button class="filter-btn" data-filter="supercar">Supercars</button>
+                <button class="filter-btn" data-filter="hypercar">Hypercars</button>
+                <button class="filter-btn" data-filter="gt">Grand Tourisme</button>
+            </div>
+
+          
+            <div class="cars-grid">
+                
+                <div class="car-card reveal-up" data-category="supercar" data-id="1">
+                    <div class="card-image-wrapper">
+                        <img src="https://mgx-backend-cdn.metadl.com/generate/images/988877/2026-02-25/6268380c-858d-455d-8863-158f70a83a98.png" alt="Ferrari SF90 Stradale" class="card-image" loading="lazy">
+                        <div class="card-badge">Supercar</div>
+                        <div class="card-overlay">
+                            <button class="btn-view" data-id="1">Voir Détails</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-brand">Ferrari</div>
+                        <h3 class="card-title">SF90 Stradale</h3>
+                        <div class="card-specs">
+                            <span class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> 2.5s 0-100</span>
+                            <span class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg> 1000 ch</span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="card-price">€ <span class="price-value" data-price="507000">0</span></span>
+                            <button class="btn-details" data-id="1">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card reveal-up delay-1" data-category="supercar" data-id="2">
+                    <div class="card-image-wrapper">
+                        <img src="https://mgx-backend-cdn.metadl.com/generate/images/988877/2026-02-25/3ffd746f-7ddd-48c4-b22b-b3440fa1ac21.png" alt="Lamborghini Revuelto" class="card-image" loading="lazy">
+                        <div class="card-badge">Supercar</div>
+                        <div class="card-overlay">
+                            <button class="btn-view" data-id="2">Voir Détails</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-brand">Lamborghini</div>
+                        <h3 class="card-title">Revuelto</h3>
+                        <div class="card-specs">
+                            <span class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> 2.5s 0-100</span>
+                            <span class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg> 1015 ch</span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="card-price">€ <span class="price-value" data-price="517000">0</span></span>
+                            <button class="btn-details" data-id="2">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+               
+                <div class="car-card reveal-up delay-2" data-category="supercar" data-id="3">
+                    <div class="card-image-wrapper">
+                        <img src="https://mgx-backend-cdn.metadl.com/generate/images/988877/2026-02-25/a778548c-016b-4147-86bc-c8d1ec83ad89.png" alt="Porsche 911 GT3 RS" class="card-image" loading="lazy">
+                        <div class="card-badge">Supercar</div>
+                        <div class="card-overlay">
+                            <button class="btn-view" data-id="3">Voir Détails</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-brand">Porsche</div>
+                        <h3 class="card-title">911 GT3 RS</h3>
+                        <div class="card-specs">
+                            <span class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> 3.2s 0-100</span>
+                            <span class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg> 525 ch</span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="card-price">€ <span class="price-value" data-price="233000">0</span></span>
+                            <button class="btn-details" data-id="3">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card reveal-up delay-3" data-category="supercar" data-id="4">
+                    <div class="card-image-wrapper">
+                        <img src="https://mgx-backend-cdn.metadl.com/generate/images/988877/2026-02-25/12a91d50-98d3-4dc2-b5bf-92a5e6009ce0.png" alt="McLaren 750S" class="card-image" loading="lazy">
+                        <div class="card-badge">Supercar</div>
+                        <div class="card-overlay">
+                            <button class="btn-view" data-id="4">Voir Détails</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-brand">McLaren</div>
+                        <h3 class="card-title">750S</h3>
+                        <div class="card-specs">
+                            <span class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> 2.8s 0-100</span>
+                            <span class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg> 750 ch</span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="card-price">€ <span class="price-value" data-price="295000">0</span></span>
+                            <button class="btn-details" data-id="4">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card reveal-up" data-category="hypercar" data-id="5">
+                    <div class="card-image-wrapper">
+                        <img src="https://mgx-backend-cdn.metadl.com/generate/images/988877/2026-02-25/58b2c9ba-b73a-4601-809c-b8210056944c.png" alt="Bugatti Chiron Super Sport" class="card-image" loading="lazy">
+                        <div class="card-badge badge-gold">Hypercar</div>
+                        <div class="card-overlay">
+                            <button class="btn-view" data-id="5">Voir Détails</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-brand">Bugatti</div>
+                        <h3 class="card-title">Chiron Super Sport</h3>
+                        <div class="card-specs">
+                            <span class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> 2.4s 0-100</span>
+                            <span class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg> 1600 ch</span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="card-price">€ <span class="price-value" data-price="3500000">0</span></span>
+                            <button class="btn-details" data-id="5">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card reveal-up delay-1" data-category="gt" data-id="6">
+                    <div class="card-image-wrapper">
+                        <img src="https://mgx-backend-cdn.metadl.com/generate/images/988877/2026-02-25/fbf3bd5e-33d7-4ee0-900a-8d3e454d35c7.png" alt="Aston Martin DB12" class="card-image" loading="lazy">
+                        <div class="card-badge badge-green">Grand Tourisme</div>
+                        <div class="card-overlay">
+                            <button class="btn-view" data-id="6">Voir Détails</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-brand">Aston Martin</div>
+                        <h3 class="card-title">DB12</h3>
+                        <div class="card-specs">
+                            <span class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> 3.6s 0-100</span>
+                            <span class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg> 680 ch</span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="card-price">€ <span class="price-value" data-price="245000">0</span></span>
+                            <button class="btn-details" data-id="6">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card reveal-up delay-2" data-category="gt" data-id="7">
+                    <div class="card-image-wrapper">
+                        <img src="https://mgx-backend-cdn.metadl.com/generate/images/988877/2026-02-25/b768688b-4c4b-4521-9c3d-8e28f0fba66e.png" alt="Mercedes-AMG GT" class="card-image" loading="lazy">
+                        <div class="card-badge badge-green">Grand Tourisme</div>
+                        <div class="card-overlay">
+                            <button class="btn-view" data-id="7">Voir Détails</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-brand">Mercedes-AMG</div>
+                        <h3 class="card-title">GT Coupé</h3>
+                        <div class="card-specs">
+                            <span class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> 3.2s 0-100</span>
+                            <span class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg> 585 ch</span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="card-price">€ <span class="price-value" data-price="198000">0</span></span>
+                            <button class="btn-details" data-id="7">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card reveal-up delay-3" data-category="gt" data-id="8">
+                    <div class="card-image-wrapper">
+                        <img src="https://mgx-backend-cdn.metadl.com/generate/images/988877/2026-02-25/bb5c8bfd-067a-4313-98d9-336330607b4e.png" alt="BMW M4 Competition" class="card-image" loading="lazy">
+                        <div class="card-badge badge-green">Grand Tourisme</div>
+                        <div class="card-overlay">
+                            <button class="btn-view" data-id="8">Voir Détails</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-brand">BMW</div>
+                        <h3 class="card-title">M4 Competition</h3>
+                        <div class="card-specs">
+                            <span class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> 3.9s 0-100</span>
+                            <span class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg> 510 ch</span>
+                        </div>
+                        <div class="card-footer">
+                            <span class="card-price">€ <span class="price-value" data-price="116000">0</span></span>
+                            <button class="btn-details" data-id="8">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content reveal-up">
+                    <p class="section-subtitle">Qui Sommes-Nous</p>
+                    <h2 class="section-title">La Passion de <span class="text-accent">l'Automobile</span></h2>
+                    <p class="about-text">Depuis plus de 20 ans, LUXE AUTO sélectionne les véhicules les plus exceptionnels pour les passionnés d'automobile les plus exigeants. Chaque voiture de notre collection est minutieusement inspectée et certifiée.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            </div>
+                            <div>
+                                <h4>Garantie Premium</h4>
+                                <p>Chaque véhicule est couvert par notre garantie exclusive de 3 ans</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            </div>
+                            <div>
+                                <h4>Excellence Certifiée</h4>
+                                <p>Inspection rigoureuse en 200 points par nos experts</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div>
+                                <h4>Livraison Mondiale</h4>
+                                <p>Service de livraison porte-à-porte dans le monde entier</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image reveal-up delay-2">
+                    <div class="about-img-wrapper">
+                        <img src="https://mgx-backend-cdn.metadl.com/generate/images/988877/2026-02-25/e6cc118e-c4d3-48df-81e6-ba3f652232a5.png" alt="Luxury Cars Showroom" loading="lazy">
+                        <div class="about-img-accent"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <p class="section-subtitle">Contactez-Nous</p>
+                <h2 class="section-title">Prenez <span class="text-accent">Rendez-vous</span></h2>
+                <p class="section-desc">Nos conseillers sont à votre disposition pour vous accompagner dans votre choix</p>
+            </div>
+            <div class="contact-grid">
+                <form class="contact-form reveal-up" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder=" " required>
+                            <label for="name">Votre Nom</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder=" " required>
+                            <label for="email">Votre Email</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <select id="car-interest" required>
+                            <option value="" disabled selected>Véhicule d'intérêt</option>
+                            <option value="ferrari">Ferrari SF90 Stradale</option>
+                            <option value="lamborghini">Lamborghini Revuelto</option>
+                            <option value="porsche">Porsche 911 GT3 RS</option>
+                            <option value="mclaren">McLaren 750S</option>
+                            <option value="bugatti">Bugatti Chiron Super Sport</option>
+                            <option value="aston">Aston Martin DB12</option>
+                            <option value="mercedes">Mercedes-AMG GT</option>
+                            <option value="bmw">BMW M4 Competition</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="4" placeholder=" " required></textarea>
+                        <label for="message">Votre Message</label>
+                    </div>
+                    <button type="submit" class="btn-primary btn-submit">
+                        <span>Envoyer le Message</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                    </button>
+                </form>
+                <div class="contact-info reveal-up delay-2">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <h4>Showroom</h4>
+                        <p>75 Avenue des Champs-Élysées<br>75008 Paris, France</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+                        </div>
+                        <h4>Téléphone</h4>
+                        <p>+33 1 42 68 53 00</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </div>
+                        <h4>Email</h4>
+                        <p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="a7c4c8c9d3c6c4d3e7cbd2dfc2c6d2d3c889c1d5">[email&#160;protected]</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <span class="logo-luxe">LUXE</span><span class="logo-auto">AUTO</span>
+                    </a>
+                    <p>L'excellence automobile depuis 2006</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Accueil</a>
+                    <a href="#collection">Collection</a>
+                    <a href="#about">À Propos</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link" aria-label="Instagram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Twitter">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="YouTube">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.43z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 LUXE AUTO. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <div class="modal" id="carModal">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modalImage" src="" alt="">
+                </div>
+                <div class="modal-info">
+                    <div class="modal-badge" id="modalBadge"></div>
+                    <h2 class="modal-title" id="modalTitle"></h2>
+                    <p class="modal-brand" id="modalBrand"></p>
+                    <p class="modal-description" id="modalDescription"></p>
+                    <div class="modal-specs-grid" id="modalSpecs"></div>
+                    <div class="modal-price-section">
+                        <span class="modal-price-label">Prix à partir de</span>
+                        <span class="modal-price" id="modalPrice"></span>
+                    </div>
+                    <button class="btn-primary btn-contact-modal" onclick="document.getElementById('carModal').classList.remove('active');document.getElementById('contact').scrollIntoView({behavior:'smooth'});">
+                        <span>Prendre Rendez-vous</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="./script.js"></script>
+</body>
+
+</html>
